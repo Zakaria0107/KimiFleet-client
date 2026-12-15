@@ -23,7 +23,8 @@ const PricingSection = ({ title }: { title?: string } = {}) => {
     perMonth: plan.perMonth,
     months: plan.months,
     highlighted: plan.highlighted,
-    ...(plan.highlighted ? { badge: t("pricing.best_value"), savings: t("pricing.savings") } : {}),
+    badge: plan.highlighted ? t("pricing.best_value") : undefined,
+    savings: plan.savingsKey ? t(plan.savingsKey) : undefined,
   }));
 
   return (
@@ -47,7 +48,7 @@ const PricingSection = ({ title }: { title?: string } = {}) => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
           {plans.map((plan, i) => (
             <motion.div
               key={plan.name}
@@ -81,7 +82,7 @@ const PricingSection = ({ title }: { title?: string } = {}) => {
                 {t("pricing.per_month", { amount: plan.perMonth })}
               </p>
               {plan.savings ? (
-                <p className="text-xs font-medium text-blue-400 mb-6">{plan.savings}</p>
+                <p className={`text-xs font-medium mb-6 ${plan.highlighted ? "text-blue-400" : "text-blue-600"}`}>{plan.savings}</p>
               ) : (
                 <div className="mb-6" />
               )}

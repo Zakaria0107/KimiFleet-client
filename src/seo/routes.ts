@@ -162,7 +162,7 @@ export const ROUTES: SeoRoute[] = [
     path: "/fr/tarifs",
     title: "Tarifs du logiciel de location de voiture | KimiFleet",
     description:
-      "Tarifs KimiFleet en dirhams : 700 MAD pour 3 mois ou 1 300 MAD pour 6 mois. Agences, véhicules et contrats illimités, toutes les fonctionnalités incluses.",
+      "Tarifs KimiFleet en dirhams : 700 MAD pour 3 mois, 1 300 MAD pour 6 mois ou 2 500 MAD pour 1 an. Agences, véhicules et contrats illimités, toutes les fonctionnalités incluses.",
     ogImageAlt: "KimiFleet, logiciel de gestion de location de voitures",
     jsonLd: ["Organization", "SoftwareApplication", "BreadcrumbList", "FAQPage"],
     lastmod: "2026-10-18",
@@ -173,7 +173,7 @@ export const ROUTES: SeoRoute[] = [
     path: "/en/pricing",
     title: "Car Rental Software Pricing in MAD | KimiFleet",
     description:
-      "KimiFleet pricing in dirhams: 700 MAD for 3 months or 1,300 MAD for 6 months. Unlimited branches, vehicles and agreements, every feature included.",
+      "KimiFleet pricing in dirhams: 700 MAD for 3 months, 1,300 MAD for 6 months or 2,500 MAD for 1 year. Unlimited branches, vehicles and agreements, every feature included.",
     ogImageAlt: "KimiFleet car rental management software",
     jsonLd: ["Organization", "SoftwareApplication", "BreadcrumbList", "FAQPage"],
     lastmod: "2026-10-18",

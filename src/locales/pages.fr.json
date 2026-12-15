@@ -119,7 +119,7 @@
       {
         "h2": "Un prix simple, en dirhams, sans facturation au véhicule",
         "paragraphs": [
-          "KimiFleet se paie par période : 700 MAD pour 3 mois ou 1 300 MAD pour 6 mois. Le nombre d'agences, de véhicules et de contrats est illimité, quel que soit le plan. Une agence de 10 voitures et un réseau de 200 véhicules paient le même prix."
+          "KimiFleet se paie par période : 700 MAD pour 3 mois, 1 300 MAD pour 6 mois ou 2 500 MAD pour 1 an. Le nombre d'agences, de véhicules et de contrats est illimité, quel que soit le plan. Une agence de 10 voitures et un réseau de 200 véhicules paient le même prix."
         ]
       }
     ],
@@ -205,7 +205,7 @@
     "breadcrumb": "Tarifs",
     "eyebrow": "Tarifs en dirhams",
     "h1": "Tarifs du logiciel de location de voiture KimiFleet",
-    "intro": "Un seul prix, toutes les fonctionnalités : KimiFleet se paie par période de 3 ou 6 mois, en dirhams, sans facturation au véhicule ni à l'agence. Le site de réservation, l'application mobile et les contrats signés par QR code sont inclus dans chaque plan.",
+    "intro": "Un seul prix, toutes les fonctionnalités : KimiFleet se paie par période de 3 mois, 6 mois ou 1 an, en dirhams, sans facturation au véhicule ni à l'agence. Le site de réservation, l'application mobile et les contrats signés par QR code sont inclus dans chaque plan.",
     "sections": [
       {
         "h2": "Ce qui est inclus dans chaque plan",
@@ -229,7 +229,7 @@
       {
         "h2": "Facturation et renouvellement",
         "paragraphs": [
-          "Le plan est réglé une fois pour la période choisie. Pendant les 7 derniers jours de la période, un rappel de renouvellement s'affiche chaque jour dans votre tableau de bord et sur l'application mobile. Le plan de 6 mois revient à environ 217 MAD par mois, soit 100 MAD d'économie par rapport à deux plans de 3 mois."
+          "Le plan est réglé une fois pour la période choisie. Pendant les 7 derniers jours de la période, un rappel de renouvellement s'affiche chaque jour dans votre tableau de bord et sur l'application mobile. Le plan de 6 mois revient à environ 217 MAD par mois, soit 100 MAD d'économie par rapport à deux plans de 3 mois. Le plan d'un an revient à environ 208 MAD par mois, soit 300 MAD d'économie par rapport à quatre plans de 3 mois."
         ]
       }
     ],
@@ -243,7 +243,7 @@
         "a": "Après votre inscription, notre équipe vous contacte sur WhatsApp pour confirmer votre plan et le paiement. Vous pouvez aussi nous écrire directement au +212 773 273 153."
       },
       {
-        "q": "Puis-je passer du plan 3 mois au plan 6 mois ?",
+        "q": "Puis-je changer de plan (3 mois, 6 mois ou 1 an) ?",
         "a": "Oui, au moment du renouvellement, vous choisissez le plan qui vous convient."
       }
     ],
@@ -274,7 +274,7 @@
       },
       {
         "h2": "3. Abonnement et paiement",
-        "text": "Deux plans sont proposés : 3 mois pour 700 MAD ou 6 mois pour 1 300 MAD. Après l'inscription, le plan et le paiement sont confirmés avec l'agence sur WhatsApp."
+        "text": "Trois plans sont proposés : 3 mois pour 700 MAD, 6 mois pour 1 300 MAD ou 1 an pour 2 500 MAD. Après l'inscription, le plan et le paiement sont confirmés avec l'agence sur WhatsApp."
       },
       {
         "h2": "4. Renouvellement",
