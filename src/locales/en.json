@@ -133,7 +133,10 @@
     "feature_4": "Booking website and mobile app included",
     "feature_5": "Unlimited contracts & QR signatures",
     "feature_6": "Customer support included",
-    "cta": "Choose This Plan",
+    "trial_title": "30-day free trial",
+    "trial_line1": "No payment until your trial ends. If KimiFleet isn't right for you, you pay nothing.",
+    "trial_line2": "Send us your car list on WhatsApp and we'll add it for you.",
+    "cta": "Start free trial",
     "note": "One-time billing for the selected period. No limit on the number of agencies or vehicles, on any plan."
   },
   "faq": {
@@ -145,8 +148,8 @@
     "a3": "Absolutely. KimiFleet is built for multi-branch agencies with centralized administration.",
     "q4": "How secure is our agency data?",
     "a4": "Each agency's data is isolated from other accounts by our multi-tenant architecture, and all traffic to and from KimiFleet is protected with HTTPS.",
-    "q5": "Can I migrate from my current spreadsheets?",
-    "a5": "Yes. You can add your vehicles, clients, and rental history directly in the dashboard in just a few minutes — no need to keep working from spreadsheets.",
+    "q5": "Do I have to type in all my cars and customers again?",
+    "a5": "No. Send us your Excel file, or just a list of your cars and customers on WhatsApp, and we'll add them to your account within 48 hours. You can also add them yourself from the dashboard.",
     "q6": "How do I track payments?",
     "a6": "Our financial module allows you to record partial and full payments, syncing them directly with your rental records and invoices.",
     "q7": "Is there a mobile app for my team?",

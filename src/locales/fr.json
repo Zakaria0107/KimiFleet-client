@@ -133,7 +133,10 @@
     "feature_4": "Site de réservation et application mobile inclus",
     "feature_5": "Contrats et signatures QR illimités",
     "feature_6": "Support client inclus",
-    "cta": "Choisir ce plan",
+    "trial_title": "30 jours d'essai gratuit",
+    "trial_line1": "Aucun paiement avant la fin de l'essai. Si KimiFleet ne vous convient pas, vous ne payez rien.",
+    "trial_line2": "Envoyez-nous la liste de vos voitures sur WhatsApp : nous les ajoutons pour vous.",
+    "cta": "Commencer l'essai gratuit",
     "note": "Facturation unique pour la période choisie. Aucune limite sur le nombre d'agences ou de véhicules, quel que soit le plan."
   },
   "faq": {
@@ -145,8 +148,8 @@
     "a3": "Absolument. KimiFleet est conçu pour les agences multi-sites avec une administration centralisée.",
     "q4": "Quelle est la sécurité des données de notre agence ?",
     "a4": "Les données de chaque agence sont isolées de celles des autres comptes grâce à une architecture multi-tenant, et tous les échanges avec KimiFleet sont protégés par HTTPS.",
-    "q5": "Puis-je migrer mes feuilles de calcul actuelles ?",
-    "a5": "Oui. Vous pouvez ajouter vos véhicules, clients et historique de location directement dans le tableau de bord en quelques minutes — plus besoin de continuer à travailler avec des tableurs.",
+    "q5": "Dois-je ressaisir toutes mes voitures et mes clients ?",
+    "a5": "Non. Envoyez-nous votre fichier Excel, ou simplement la liste de vos voitures et de vos clients sur WhatsApp, et nous les ajoutons dans votre compte sous 48 h. Vous pouvez aussi les ajouter vous-même depuis le tableau de bord.",
     "q6": "Comment suivre les paiements ?",
     "a6": "Notre module financier vous permet d'enregistrer les paiements partiels et complets, en les synchronisant directement avec vos dossiers de location et vos factures.",
     "q7": "Existe-t-il une application mobile pour mon équipe ?",

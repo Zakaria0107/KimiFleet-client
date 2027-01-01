@@ -235,12 +235,16 @@
     ],
     "faq": [
       {
+        "q": "How does the free trial work?",
+        "a": "You use KimiFleet free for 30 days, with every feature included. No payment is due before the trial ends. If you stop during the trial, you pay nothing."
+      },
+      {
         "q": "Are there hidden fees?",
         "a": "No. The plan price includes every feature, with no limit on branches, vehicles or agreements."
       },
       {
         "q": "How do I pay for my subscription?",
-        "a": "After you sign up, our team contacts you on WhatsApp to confirm your plan and payment. You can also message us directly at +212 773 273 153."
+        "a": "When your 30-day trial ends, we confirm your plan with you on WhatsApp. You then pay by bank transfer or in cash. You can also message us directly at +212 773 273 153."
       },
       {
         "q": "Can I switch between the 3-month, 6-month and 1-year plans?",
@@ -273,8 +277,8 @@
         "text": "The agency creates its account on kimifleet.com and is responsible for its login credentials and for the access it gives to its team members."
       },
       {
-        "h2": "3. Subscription and payment",
-        "text": "Three plans are available: 3 months for 700 MAD, 6 months for 1,300 MAD or 1 year for 2,500 MAD. After signup, the plan and payment are confirmed with the agency on WhatsApp."
+        "h2": "3. Free trial, subscription and payment",
+        "text": "Every new agency gets a 30-day free trial from the day it signs up. No payment is due before the trial ends, and an agency that stops during the trial owes nothing. Three plans are then available: 3 months for 700 MAD, 6 months for 1,300 MAD or 1 year for 2,500 MAD. When the trial ends, the plan is confirmed with the agency on WhatsApp, then paid by bank transfer or in cash. The paid period starts when the free trial ends."
       },
       {
         "h2": "4. Renewal",
@@ -294,7 +298,7 @@
       },
       {
         "h2": "8. End of the subscription",
-        "text": "Either the agency or the provider can end the subscription at the end of a period. The agency's data is kept and remains exportable. For any request about deleting its data, the agency can contact the provider."
+        "text": "The agency can stop at any time during the free trial, at no cost. Either the agency or the provider can end the subscription at the end of a period. The agency's data is kept and remains exportable. For any request about deleting its data, the agency can contact the provider."
       },
       {
         "h2": "9. Service availability",

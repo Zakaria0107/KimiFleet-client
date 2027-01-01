@@ -235,12 +235,16 @@
     ],
     "faq": [
       {
+        "q": "Comment fonctionne l'essai gratuit ?",
+        "a": "Vous utilisez KimiFleet gratuitement pendant 30 jours, avec toutes les fonctionnalités. Aucun paiement n'est demandé avant la fin de l'essai. Si vous arrêtez pendant l'essai, vous ne payez rien."
+      },
+      {
         "q": "Y a-t-il des frais cachés ?",
         "a": "Non. Le prix du plan comprend toutes les fonctionnalités, sans limite d'agences, de véhicules ou de contrats."
       },
       {
         "q": "Comment payer mon abonnement ?",
-        "a": "Après votre inscription, notre équipe vous contacte sur WhatsApp pour confirmer votre plan et le paiement. Vous pouvez aussi nous écrire directement au +212 773 273 153."
+        "a": "À la fin des 30 jours d'essai, nous confirmons votre plan avec vous sur WhatsApp. Vous payez ensuite par virement bancaire ou en espèces. Vous pouvez aussi nous écrire directement au +212 773 273 153."
       },
       {
         "q": "Puis-je changer de plan (3 mois, 6 mois ou 1 an) ?",
@@ -273,8 +277,8 @@
         "text": "L'agence crée son compte sur kimifleet.com et reste responsable de ses identifiants de connexion, ainsi que des accès qu'elle donne aux membres de son équipe."
       },
       {
-        "h2": "3. Abonnement et paiement",
-        "text": "Trois plans sont proposés : 3 mois pour 700 MAD, 6 mois pour 1 300 MAD ou 1 an pour 2 500 MAD. Après l'inscription, le plan et le paiement sont confirmés avec l'agence sur WhatsApp."
+        "h2": "3. Essai gratuit, abonnement et paiement",
+        "text": "Chaque nouvelle agence bénéficie d'un essai gratuit de 30 jours à compter de son inscription. Aucun paiement n'est dû avant la fin de l'essai, et l'agence qui arrête pendant l'essai ne doit rien. Trois plans sont ensuite proposés : 3 mois pour 700 MAD, 6 mois pour 1 300 MAD ou 1 an pour 2 500 MAD. À la fin de l'essai, le plan est confirmé avec l'agence sur WhatsApp, puis réglé par virement bancaire ou en espèces. La période payée commence à la fin de l'essai gratuit."
       },
       {
         "h2": "4. Renouvellement",
@@ -294,7 +298,7 @@
       },
       {
         "h2": "8. Fin de l'abonnement",
-        "text": "L'agence comme l'éditeur peuvent mettre fin à l'abonnement à la fin d'une période. Les données de l'agence restent conservées et exportables. Pour toute demande concernant la suppression de ses données, l'agence peut contacter l'éditeur."
+        "text": "L'agence peut arrêter à tout moment pendant l'essai gratuit, sans frais. L'agence comme l'éditeur peuvent mettre fin à l'abonnement à la fin d'une période. Les données de l'agence restent conservées et exportables. Pour toute demande concernant la suppression de ses données, l'agence peut contacter l'éditeur."
       },
       {
         "h2": "9. Disponibilité du service",

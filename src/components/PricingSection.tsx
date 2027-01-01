@@ -48,6 +48,19 @@ const PricingSection = ({ title }: { title?: string } = {}) => {
           </p>
         </motion.div>
 
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="max-w-6xl mx-auto mb-12 rounded-3xl bg-blue-600 text-white text-center px-6 py-8"
+        >
+          <h3 className="font-display text-2xl md:text-3xl font-bold mb-3 tracking-tight">
+            {t("pricing.trial_title")}
+          </h3>
+          <p>{t("pricing.trial_line1")}</p>
+          <p className="mt-1">{t("pricing.trial_line2")}</p>
+        </motion.div>
+
         <div className="grid md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
           {plans.map((plan, i) => (
             <motion.div
